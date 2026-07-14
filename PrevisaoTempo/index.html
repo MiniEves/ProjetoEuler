@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplicativo de Previsão do Tempo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌤️ Previsão do Tempo</h1>
+
+    <select id="city-select">
+      <option value=""></option>
+      <option value="paris">Paris</option>
+      <option value="london">London</option>
+      <option value="tokyo">Tokyo</option>
+      <option value="los angeles">Los Angeles</option>
+      <option value="chicago">Chicago</option>
+      <option value="new york">New York</option>
+    </select>
+
+    <button id="get-weather-btn">Buscar Clima</button>
+
+    <div id="weather-card" class="hidden">
+      <h2 id="location"></h2>
+
+      <img id="weather-icon" src="" alt="Ícone do clima">
+
+      <p><strong>Clima:</strong> <span id="weather-main"></span></p>
+
+      <p><strong>Temperatura:</strong>
+        <span id="main-temperature"></span>
+      </p>
+
+      <p><strong>Sensação térmica:</strong>
+        <span id="feels-like"></span>
+      </p>
+
+      <p><strong>Umidade:</strong>
+        <span id="humidity"></span>
+      </p>
+
+      <p><strong>Velocidade do vento:</strong>
+        <span id="wind"></span>
+      </p>
+
+      <p><strong>Rajada de vento:</strong>
+        <span id="wind-gust"></span>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
